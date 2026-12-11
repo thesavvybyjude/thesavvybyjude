@@ -1,35 +1,34 @@
-### Jude Thompson
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Jude Thompson, AI-native DevSecOps engineer. A pipeline: build, check, smoke, a11y, scan, publish." src="assets/header-light.svg" width="100%">
+</picture>
 
-AI-native systems engineer in Nigeria. I build AI agents, automation and the cloud infrastructure that runs them, and I learn by shipping real projects end to end.
+I'm Jude, a Computer Science graduate (AFIT) in Nigeria. I work on CI/CD, infrastructure and secure delivery, and I use AI agents to build and check the work.
 
-Computer Science, Air Force Institute of Technology (AFIT), Kaduna. I also run Savvy by Jude, a small studio building systems and automation for early-stage founders.
+**Now, December 2026:** shipped the [DevOps Study Hub](https://thesavvybyjude.github.io/devops-study-hub/) and added secret and vulnerability scanning to its pipeline. Doing DevOps on a team project, and building [CoLab Hub OS](https://github.com/thesavvybyjude/colab) spec first.
 
-**Working on now**
+### Featured
 
-- **Project Savvy** — a context-aware personal AI assistant, built on the Business Context Operating System below
-- **DevOps on [AXEL](https://github.com/ASHIR-TECH/AXEL)** — CI/CD and deployment for a team product
-
----
-
-#### Selected work
-
-| Project | What it is | Built with |
+| Project | Status | What it shows |
 |---|---|---|
-| [**BCOS Platform**](https://github.com/thesavvybyjude/bcos-platform) | Turns a Markdown knowledge base into an API, semantic search, knowledge graph and MCP tools that AI agents can call | FastAPI · Next.js · Postgres · Neo4j · Chroma · Docker · K8s |
-| [**Agentic Brand OS**](https://github.com/thesavvybyjude/agentic-brand-os) | Fifteen AI agents that plan, draft and publish social content, with a human approving every post | n8n · LangChain · Next.js · Supabase |
-| [**THESA Harness**](https://github.com/thesavvybyjude/harness_v1) | A small, strictly typed core for client-specific AI agents: runtime, memory, tools, per-client config. 73 tests | Python · FastAPI · OpenAI · SQLite · Chroma |
-| [**Commodity Forecasting**](https://github.com/thesavvybyjude/commodity_forecast_framework) | Scrapes Nigerian market prices and forecasts food prices with continuously retrained models. Final-year dissertation | Python · LSTM · XGBoost · Streamlit · n8n |
-| [**Offline AI Tutor**](https://github.com/thesavvybyjude/Offline-First-Android-AI-Tutoring-App) | An Android tutor for WAEC students that runs an LLM and RAG fully on the device, no internet needed | llama.cpp · FAISS · Kivy · SQLite |
-| [**Fushion**](https://github.com/thesavvybyjude/fushion-marketplace) | Multi-vendor marketplace for West Africa, from catalogue and search to Paystack checkout | Next.js · Fastify · Prisma · Redis · Typesense |
+| [**DevOps Study Hub**](https://github.com/thesavvybyjude/devops-study-hub) · [live](https://thesavvybyjude.github.io/devops-study-hub/) | Live | A free 38-module course from Linux to DevSecOps. It goes live only when CI passes: code-block checks, every route opened in a browser, WCAG A/AA, gitleaks and Trivy. |
+| [**CoLab Hub OS**](https://github.com/thesavvybyjude/colab) | In progress | Hub management in Django, written spec first. 13 modules, 128 tests on SQLite and PostgreSQL, Docker and CI from the first slice. |
+| [**BCOS Platform**](https://github.com/thesavvybyjude/bcos-platform) | Demo | A Markdown knowledge base served as an API, semantic search, a knowledge graph and MCP tools. Docker Compose and Kubernetes manifests. |
+| [**THESA Harness**](https://github.com/thesavvybyjude/harness_v1) | In progress | A small, strictly typed core for client-specific AI agents. 73 tests, mypy strict. |
+| [**Commodity forecasting**](https://github.com/thesavvybyjude/commodity_forecast_framework) | Dissertation | Scrapes Nigerian market prices and keeps retraining forecast models, with a rollback guard. |
 
-#### Tools I reach for
+Also: DevOps on a team project (private), and the Automation Book, a library of n8n automations with 43 tests run against a throwaway lab (private for now).
 
-- **AI** — OpenAI API, LangChain, RAG (FAISS, Chroma), MCP, local models (llama.cpp, Ollama)
-- **Backend** — Python (FastAPI), TypeScript (Node, Fastify), PHP, Postgres, Supabase, Redis
-- **Frontend** — Next.js, React, Tailwind
-- **Cloud and DevOps** — Docker, Kubernetes, GitHub Actions, Vercel, Railway, Netlify
-- **Automation** — n8n, scheduled agents, webhooks
+### Tooling
 
-#### Elsewhere
+- **Linux and shell:** Ubuntu, Bash, Git, GitHub CLI
+- **Containers:** Docker, Docker Compose, Kubernetes manifests
+- **CI/CD:** GitHub Actions, GitHub Pages, Playwright smoke tests, axe accessibility checks
+- **Security:** gitleaks, Trivy, Dependabot, checksum-pinned tools in CI
+- **Observability:** Prometheus, Grafana, Loki
+- **AI engineering:** RAG, MCP servers, LLM agents, local models
+- **Automation:** n8n, Postgres
 
-[LinkedIn](https://www.linkedin.com/in/thesavvybyjude) · [X](https://x.com/thesavvybyjude) · [Instagram](https://www.instagram.com/thesavvybyjude)
+### Elsewhere
+
+[Portfolio](https://jude-portfolio-lilac.vercel.app) · [LinkedIn](https://www.linkedin.com/in/thesavvybyjude) · [X](https://x.com/thesavvybyjude)
